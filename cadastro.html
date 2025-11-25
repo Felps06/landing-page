@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Usuário</title>
+
+  <link rel="stylesheet" href="src/style/header.css">
+  <link rel="stylesheet" href="src/style/home.css">
+  <link rel="stylesheet" href="src/style/styles.css">
+</head>
+<body>
+  <header>
+    <nav id="navbar">
+      <i class="fa-solid fa-tractor" id="nav_logo"> Backhoe Loader</i>
+      <h1 id="nav_logo">Faça seu cadastro aqui</h1>
+      <ul id="nav_list">
+        <li class="nav-item"><a href="index.php">Início</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="cadastro-section">
+    <div class="form">
+      <div class="card">
+        <div class="card-top">
+          <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="Usuário" class="img-login">
+          <h2 class="title">Crie sua conta</h2>
+        </div>
+
+        <!-- FORMULÁRIO DE CADASTRO -->
+        <form action="php/cadastrar.php" method="POST">
+          <div class="card-group">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+          </div>
+
+          <div class="card-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+          </div>
+
+          <div class="card-group">
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" name="senha" placeholder="Crie uma senha" required>
+          </div>
+
+          <div class="card-group">
+            <button type="submit" class="btn-default">Cadastrar</button>
+          </div>
+
+          <div class="card-group">
+            <p>Já tem uma conta? <a href="logar.html">Faça login</a></p>
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+</body>
+</html>

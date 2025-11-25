@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Painel</title>
+  <link rel="stylesheet" href="src/style/header.css">
+  <link rel="stylesheet" href="src/style/home.css">
+  <link rel="stylesheet" href="src/style/styles.css">
+</head>
+<body>
+  <header>
+    <nav id="navbar">
+      <i class="fa-solid fa-tractor" id="nav_logo"> Backhoe Loader</i>
+      <h1 id="nav_logo">Já tem uma conta? Faça login</h1>
+      <ul id="nav_list">
+        <li class="nav-item"><a href="index.html">Início</a></li>
+        <li class="nav-item active"><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </nav>
+  </header>
+  <form class="form" action="php/logar.php" method="POST">
+    <div class="card">
+      <div class="card-top">
+        <img src="src/img/login-avatar.png" class="img-login" alt="Avatar">
+        <h2 class="title">Painel de Controle</h2>
+        <p>Gerencie seu negócio</p>
+      </div>
+
+      <div class="card-group">
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Digite seu email" required>
+      </div>
+
+      <div class="card-group">
+        <label>Senha</label>
+        <input type="password" name="senha" placeholder="Digite sua senha" required>
+      </div>
+
+      <div class="card-group btn">
+        <button type="submit">Acessar</button>
+      </div>
+    </div>
+  </form>
+</body>
+</html>
